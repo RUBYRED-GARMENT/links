@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1c0407">
 <title>RUBYRED GARMENT | Engineering Job Fair</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
@@ -12,11 +13,12 @@
   --card:#2a060b; --line:rgba(255,255,255,.22); --text:#fff; --muted:#f0b9bd;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:100%}
+html{background:#1c0407;overflow-x:hidden}
 body{
   font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
   color:var(--text);
-  background:radial-gradient(120% 80% at 50% 0%,var(--bg2),var(--bg) 70%) fixed;
+  min-height:100vh;min-height:100dvh;
+  background:radial-gradient(120% 80% at 50% 0%,var(--bg2),var(--bg) 70%);
   display:flex;justify-content:center;overflow-x:hidden;
 }
 /* stitched grid echoing the logo */
