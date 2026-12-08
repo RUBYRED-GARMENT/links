@@ -162,13 +162,20 @@ document.getElementById("badge").textContent = EVENT.badge;
 document.getElementById("tag").textContent = EVENT.tag;
 document.getElementById("tagAr").textContent = EVENT.tagAr;
 document.getElementById("yr").textContent = new Date().getFullYear();
-const logoSrc = document.querySelector(".logo img").src;
-["icon", "apple-touch-icon"].forEach(rel => {
-  const l = document.createElement("link");
-  l.rel = rel;
-  l.href = logoSrc;
-  document.head.appendChild(l);
-});
+/* Favicon = circular logo */
+const img = document.querySelector(".logo img");
+const c = document.createElement("canvas");
+c.width = c.height = 128;
+const ctx = c.getContext("2d");
+ctx.beginPath();
+ctx.arc(64, 64, 64, 0, Math.PI * 2);
+ctx.clip();
+ctx.drawImage(img, 0, 0, 128, 128);
+const l = document.createElement("link");
+l.rel = "icon";
+l.type = "image/png";
+l.href = c.toDataURL("image/png");
+document.head.appendChild(l);
   
 </script>
 </body>
