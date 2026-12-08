@@ -131,8 +131,8 @@ const EVENT = {
   tag:   "Start your engineering career with us",
 };
 const LINKS = [
-{ name:"Email", title:"Send your CV", sub:"Apply: rubyredgarment4@gmail.com", url:"mailto:rubyredgarment4@gmail.com?subject=Job%20Fair%20Application%20-%20Fresh%20Graduate%20Engineer&body=Hello%20RUBYRED%20HR%20Team%2C%0A%0AI%20would%20like%20to%20apply.%20Please%20find%20my%20CV%20attached.%0A%0AName%3A%20%0APhone%3A%20%0AUniversity%3A%20%0ADepartment%3A%20", featured:true, pill:"Apply" },
-  { name:"WhatsApp", title:"Ask our HR team",     sub:"Questions about openings",     url:"https://wa.me/201279552202" },   // country code + number, no + or spaces
+{ name:"Email", title:"Send your CV", sub:"Apply: hr@rubyredgarment.com", url:"mailto:hr@rubyredgarment.com?subject=Job%20Fair%20Application%20-%20Fresh%20Graduate%20Engineer&body=Hello%20RUBYRED%20HR%20Team%2C%0A%0AI%20would%20like%20to%20apply.%20Please%20find%20my%20CV%20attached.%0A%0AName%3A%20%0APhone%3A%20%0AUniversity%3A%20%0ADepartment%3A%20", featured:true, pill:"Apply" },
+  { name:"WhatsApp", title:"Ask our HR team",     sub:"Questions about openings",     url:"https://wa.me/201060150042" },   // country code + number, no + or spaces
   { name:"LinkedIn", title:"Follow us on LinkedIn", sub:"Company page & job posts",   url:"https://www.linkedin.com/company/rubyred-garment-manufacturing-s-a-e/posts/" },
   { name:"Facebook", title:"Follow us on Facebook", sub:"News & updates",             url:"https://www.facebook.com/RUBYREDGARMENTSAE/" },
   { name:"Location", title:"Visit our factory", sub:"Borg Al Arab, Egypt 23714",      url:"https://www.google.com/maps?q=30.835193634033203,29.57166862487793" }
@@ -162,6 +162,14 @@ document.getElementById("badge").textContent = EVENT.badge;
 document.getElementById("tag").textContent = EVENT.tag;
 document.getElementById("tagAr").textContent = EVENT.tagAr;
 document.getElementById("yr").textContent = new Date().getFullYear();
+const logoSrc = document.querySelector(".logo img").src;
+["icon", "apple-touch-icon"].forEach(rel => {
+  const l = document.createElement("link");
+  l.rel = rel;
+  l.href = logoSrc;
+  document.head.appendChild(l);
+});
+  
 </script>
 </body>
 </html>
